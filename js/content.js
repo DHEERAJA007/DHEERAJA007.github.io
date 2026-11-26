@@ -86,6 +86,16 @@ export const content = {
         links: { code: `${GITHUB}/Intrusion-detection-Using-Machine-Learning`, live: '' },
       },
       {
+        title: 'AutoMind: Vehicle Health AI',
+        kicker: 'ML · RAG · Flask · Flutter',
+        description:
+          'Monitors simulated car telemetry and raises smart alerts: an Isolation Forest flags unusual readings (F1 0.93, 1.6% false positives) and a RAG assistant answers maintenance questions from the manual with page citations — shared by a web dashboard and a Flutter app.',
+        tech: ['Python', 'Flask', 'Scikit-learn', 'FAISS', 'Flutter'],
+        image: 'assets/project-automind.svg',
+        alt: 'Mock screen of the AutoMind dashboard with live readings, an anomaly alert and the AI maintenance assistant',
+        links: { code: `${GITHUB}/car-telemetry-anomaly-detection`, live: '' },
+      },
+      {
         title: 'Connected Car Analytics',
         kicker: 'Real-time Data · Flask',
         description:
@@ -114,16 +124,6 @@ export const content = {
         image: 'assets/project-face.svg',
         alt: 'Mock screen of the face recognition app with a labelled bounding box around a face',
         links: { code: `${GITHUB}/Face-recognisation`, live: '' },
-      },
-      {
-        title: 'To-Do App with CI/CD',
-        kicker: 'DevOps · Flask',
-        description:
-          'A Flask + SQLite task manager shipped like production software: Pytest unit tests, a Docker image and a GitHub Actions pipeline that tests and builds on every push.',
-        tech: ['Flask', 'Docker', 'GitHub Actions', 'Pytest'],
-        image: 'assets/project-todo.svg',
-        alt: 'Mock screen of the to-do app next to a passing CI pipeline',
-        links: { code: `${GITHUB}/TO-DO-APP`, live: '' },
       },
     ],
   },

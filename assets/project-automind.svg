@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <!-- Mock screen: AutoMind AI (live readings, ML anomaly alert, RAG assistant, phone app) -->
+  <defs>
+    <radialGradient id="glow" cx=".35" cy=".4" r=".55">
+      <stop offset="0" stop-color="#E10600" stop-opacity=".22"/><stop offset="1" stop-color="#E10600" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E10600" stop-opacity=".4"/><stop offset="1" stop-color="#E10600" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0a0a0a"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <text x="80" y="100" fill="#f5f5f5" font-family="Arial Black, Arial, sans-serif" font-size="30" letter-spacing="3">AUTOMIND AI</text>
+  <text x="1180" y="98" fill="#E10600" font-family="Arial, sans-serif" font-size="22" letter-spacing="4" text-anchor="end">● LIVE · AUTO-001</text>
+
+  <!-- reading tiles -->
+  <g font-family="Arial, sans-serif" letter-spacing="3">
+    <rect x="80" y="150" width="250" height="140" fill="#121212" stroke="#262626" stroke-width="2"/>
+    <text x="105" y="192" fill="#8a8a8a" font-size="18">SPEED</text>
+    <text x="105" y="262" fill="#f5f5f5" font-family="Impact, Arial Black, sans-serif" font-size="56">25</text>
+    <rect x="350" y="150" width="250" height="140" fill="#1a0201" stroke="#5a0200" stroke-width="2"/>
+    <text x="375" y="192" fill="#ff8a7a" font-size="18">RPM</text>
+    <text x="375" y="262" fill="#ff4d42" font-family="Impact, Arial Black, sans-serif" font-size="56">5,200</text>
+    <rect x="620" y="150" width="250" height="140" fill="#121212" stroke="#262626" stroke-width="2"/>
+    <text x="645" y="192" fill="#8a8a8a" font-size="18">COOLANT °C</text>
+    <text x="645" y="262" fill="#f5f5f5" font-family="Impact, Arial Black, sans-serif" font-size="56">94</text>
+    <rect x="890" y="150" width="290" height="140" fill="#121212" stroke="#262626" stroke-width="2"/>
+    <text x="915" y="192" fill="#8a8a8a" font-size="18">BATTERY V</text>
+    <text x="915" y="262" fill="#f5f5f5" font-family="Impact, Arial Black, sans-serif" font-size="56">13.9</text>
+  </g>
+
+  <!-- telemetry chart -->
+  <rect x="80" y="315" width="1100" height="270" fill="#0f0f0f" stroke="#252525" stroke-width="2"/>
+  <text x="105" y="355" fill="#8a8a8a" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">RPM · LAST 60 READINGS</text>
+  <path d="M100 540 L180 520 L260 530 L340 505 L420 515 L500 495 L580 505 L660 490 L740 500 L820 470 L900 420 L980 380 L1060 390 L1150 370 L1150 570 L100 570 Z" fill="url(#fill)"/>
+  <polyline points="100,540 180,520 260,530 340,505 420,515 500,495 580,505 660,490 740,500 820,470 900,420 980,380 1060,390 1150,370" fill="none" stroke="#E10600" stroke-width="4"/>
+  <circle cx="1150" cy="370" r="9" fill="#fff"/>
+
+  <!-- ML anomaly alert -->
+  <g font-family="Arial, sans-serif">
+    <rect x="80" y="610" width="1100" height="110" fill="#140303" stroke="#5a0200" stroke-width="2"/>
+    <rect x="80" y="610" width="8" height="110" fill="#E10600"/>
+    <rect x="110" y="635" width="150" height="34" fill="#E10600"/>
+    <text x="185" y="659" fill="#fff" font-size="17" letter-spacing="3" text-anchor="middle">ML ANOMALY</text>
+    <text x="280" y="660" fill="#f5f5f5" font-size="24">High RPM at low speed — possible drivetrain slip</text>
+    <text x="110" y="700" fill="#8a8a8a" font-size="19">Isolation Forest · unusual: engine_rpm, speed_kmh · no rule fired</text>
+  </g>
+
+  <!-- RAG assistant -->
+  <g font-family="Arial, sans-serif">
+    <rect x="80" y="745" width="1100" height="190" fill="#121212" stroke="#262626" stroke-width="2"/>
+    <text x="110" y="785" fill="#8a8a8a" font-size="18" letter-spacing="3">AI MAINTENANCE ASSISTANT</text>
+    <rect x="620" y="805" width="530" height="48" rx="24" fill="#2a2a2a"/>
+    <text x="645" y="836" fill="#ddd" font-size="20">Coolant temp is too high — what do I do?</text>
+    <rect x="110" y="868" width="760" height="48" rx="24" fill="#3a0806"/>
+    <text x="135" y="899" fill="#f5f5f5" font-size="20">Stop safely and let the engine cool…  [Manual p.4]</text>
+  </g>
+
+  <!-- phone -->
+  <rect x="1250" y="150" width="270" height="785" rx="36" fill="#111" stroke="#2c2c2c" stroke-width="4"/>
+  <rect x="1340" y="168" width="90" height="12" rx="6" fill="#222"/>
+  <text x="1280" y="235" fill="#f5f5f5" font-family="Arial Black, Arial, sans-serif" font-size="22">AutoMind</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="1280" y="265" width="210" height="110" rx="16" fill="#1b1b1b"/>
+    <text x="1300" y="300" fill="#8a8a8a" font-size="15" letter-spacing="2">HEALTH</text>
+    <text x="1300" y="352" fill="#ff4d42" font-family="Impact, Arial Black, sans-serif" font-size="42">1 ALERT</text>
+    <rect x="1280" y="395" width="210" height="150" rx="16" fill="#1b1b1b"/>
+    <polyline points="1295,520 1330,500 1365,510 1400,470 1435,480 1475,430" fill="none" stroke="#E10600" stroke-width="4"/>
+    <rect x="1280" y="565" width="210" height="80" rx="16" fill="#140303" stroke="#5a0200" stroke-width="2"/>
+    <text x="1300" y="598" fill="#ff8a7a" font-size="15" letter-spacing="2">CRITICAL</text>
+    <text x="1300" y="626" fill="#f5f5f5" font-size="17">Coolant 112 °C</text>
+    <rect x="1280" y="660" width="210" height="80" rx="16" fill="#1b1b1b"/>
+    <text x="1300" y="693" fill="#8a8a8a" font-size="15" letter-spacing="2">LAST SERVICE</text>
+    <text x="1300" y="721" fill="#f5f5f5" font-size="17">Oil change · 12,400 km</text>
+    <rect x="1280" y="860" width="210" height="50" rx="25" fill="#E10600"/>
+    <text x="1385" y="892" fill="#fff" font-size="17" letter-spacing="3" text-anchor="middle">ACKNOWLEDGE</text>
+  </g>
+</svg>
