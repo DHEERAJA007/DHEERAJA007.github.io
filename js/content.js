@@ -47,7 +47,7 @@ export const content = {
     location: 'Based in India · Open to work',
     photo: {
       // Background removed, so the page shows through around you
-      src: 'assets/portrait-vit.webp',
+      src: 'assets/portrait-vit-hd.webp',
       alt: 'Portrait of Dheeraj Alahari',
       width: 800,
       height: 1000,
