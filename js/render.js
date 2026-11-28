@@ -35,6 +35,7 @@ const ICONS = {
   github: '<path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
   linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>',
   award: '<circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/>',
+  cloud: '<path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z"/>',
   quote: '<path fill="currentColor" stroke="none" d="M3 19v-6c0-4.5 2.2-7.6 6.5-9l1.2 2.2C8.4 7.2 7.3 8.8 7.2 11H11v8H3zm10 0v-6c0-4.5 2.2-7.6 6.5-9l1.2 2.2c-2.3 1-3.4 2.6-3.5 4.8H21v8h-8z"/>',
 };
 
@@ -204,10 +205,12 @@ function renderExperience(c) {
  * Decorative (empty alt) because the name is always written next to it;
  * if a slug doesn't exist the image just removes itself.
  */
-const logo = (slug, cls = 'logo') =>
-  slug
-    ? `<img class="${cls}" src="https://cdn.simpleicons.org/${encodeURIComponent(slug)}/e6e6e6" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.remove()">`
-    : '';
+const logo = (slug, cls = 'logo') => {
+  if (!slug) return '';
+  // 'inline:<name>' uses one of the site's own icons (for brands Simple Icons doesn't carry)
+  if (slug.startsWith('inline:')) return icon(slug.slice(7)).replace('class="icon', `class="${cls} icon`);
+  return `<img class="${cls}" src="https://cdn.simpleicons.org/${encodeURIComponent(slug)}/e6e6e6" alt="" width="16" height="16" loading="lazy" decoding="async" onerror="this.remove()">`;
+};
 
 function renderAbout(c) {
   const edu = c.education.items

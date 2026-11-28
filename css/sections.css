@@ -342,13 +342,13 @@ main, .footer { position: relative; z-index: 1; }
 }
 .hero__canvas.is-ready { opacity: 1; }
 
-/* Two columns: photo on the left, all the text on the right */
+/* Two columns: all the text on the left, photo on the right (the subject looks toward the text) */
 .hero__inner {
   position: relative;
   z-index: 2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-areas: 'photo content';
+  grid-template-areas: 'content photo';
   align-items: end;
   gap: clamp(24px, 4vw, 64px);
   max-width: var(--maxw);
@@ -1070,6 +1070,7 @@ a.cert:hover .cert__name, a.cert:focus-visible .cert__name { color: var(--accent
 .chip { display: inline-flex; align-items: center; gap: 7px; }
 .chip__logo { width: 13px; height: 13px; flex: none; opacity: 0.85; transition: opacity 0.3s, scale 0.45s var(--spring); }
 .chip:hover .chip__logo, .skill-group.is-lit .chip__logo { opacity: 1; scale: 1.15; }
+svg.chip__logo { color: #e6e6e6; }  /* built-in icons, matched to the Simple Icons grey */
 
 .cert { align-items: center; }
 .cert__logo {

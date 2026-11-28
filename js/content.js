@@ -47,7 +47,7 @@ export const content = {
     location: 'Based in India · Open to work',
     photo: {
       // Background removed, so the page shows through around you
-      src: 'assets/portrait-cutout.webp',
+      src: 'assets/portrait-vit.webp',
       alt: 'Portrait of Dheeraj Alahari',
       width: 800,
       height: 1000,
@@ -131,7 +131,7 @@ export const content = {
   /* ---------- Experience (rendered as a data pipeline) ---------- */
   experience: {
     title: 'Experience',
-    intro: 'Leadership and creative roles at VIT — each stage feeds the next.',
+    intro: 'From leading student societies at VIT to shipping AI products in industry — each stage feeds the next.',
     // `stage` is the small red label on each card. Add or remove entries freely.
     items: [
       {
@@ -155,6 +155,18 @@ export const content = {
           'Ran technical support for stage and online events attended by 700+ students.',
         ],
         tech: ['Figma', 'Web Design', 'Video', 'Photography'],
+      },
+      {
+        stage: 'Industry',
+        role: 'AI Full Stack Intern',
+        org: 'Digihumans.ai',
+        period: 'Oct 2026 – Present',
+        points: [
+          'Built and launched a full-stack AI job-matching platform (TypeScript, Node.js, REST APIs, Tailwind CSS) with a responsive, mobile-first UI, LLM features via Amazon Bedrock and 230+ automated tests.',
+          'Developed a serverless back end on AWS Lambda, DynamoDB, S3 and SQS, deployed to production with AWS SAM and CloudFront, with OAuth 2.0 and 6 job-board API integrations.',
+          'Shipped privacy-first features (data export, consent, secure file upload) through Git/GitHub pull requests in an Agile team.',
+        ],
+        tech: ['TypeScript', 'Node.js', 'REST APIs', 'AWS', 'LLM / GenAI', 'Tailwind CSS', 'Git', 'Docker'],
       },
     ],
     // Final node of the pipeline
@@ -185,15 +197,22 @@ export const content = {
     groups: [
       { name: 'Languages', items: [
         { name: 'Python', icon: 'python' }, { name: 'Java', icon: 'openjdk' }, { name: 'C / C++', icon: 'cplusplus' },
-        { name: 'SQL', icon: 'mysql' }, { name: 'JavaScript', icon: 'javascript' }, { name: 'Go', icon: 'go' },
+        { name: 'SQL', icon: 'mysql' }, { name: 'JavaScript', icon: 'javascript' }, { name: 'TypeScript', icon: 'typescript' },
+        { name: 'Go', icon: 'go' },
       ] },
       { name: 'ML & Data', items: [
         { name: 'Scikit-learn', icon: 'scikitlearn' }, { name: 'Pandas', icon: 'pandas' }, { name: 'NumPy', icon: 'numpy' },
         { name: 'OpenCV', icon: 'opencv' }, { name: 'Streamlit', icon: 'streamlit' }, { name: 'Plotly', icon: 'plotly' },
       ] },
       { name: 'Backend & Web', items: [
-        { name: 'FastAPI', icon: 'fastapi' }, { name: 'Flask', icon: 'flask' }, { name: 'REST APIs', icon: 'openapiinitiative' },
-        { name: 'MongoDB', icon: 'mongodb' }, { name: 'MySQL', icon: 'mysql' }, { name: 'HTML / CSS', icon: 'html5' },
+        { name: 'Node.js', icon: 'nodedotjs' }, { name: 'FastAPI', icon: 'fastapi' }, { name: 'Flask', icon: 'flask' },
+        { name: 'REST APIs', icon: 'openapiinitiative' }, { name: 'MongoDB', icon: 'mongodb' }, { name: 'MySQL', icon: 'mysql' },
+        { name: 'HTML / CSS', icon: 'html5' }, { name: 'Tailwind CSS', icon: 'tailwindcss' },
+      ] },
+      // AWS logos aren't on Simple Icons, so these use the site's own icons ('inline:<name>', see ICONS in render.js)
+      { name: 'Cloud & GenAI', items: [
+        { name: 'AWS Lambda', icon: 'inline:cloud' }, { name: 'DynamoDB', icon: 'inline:cloud' }, { name: 'Amazon S3', icon: 'inline:cloud' },
+        { name: 'AWS SAM', icon: 'inline:cloud' }, { name: 'Amazon Bedrock', icon: 'inline:sparkle' }, { name: 'LLMs / GenAI', icon: 'inline:sparkle' },
       ] },
       { name: 'Tools & DevOps', items: [
         { name: 'Git', icon: 'git' }, { name: 'Docker', icon: 'docker' }, { name: 'GitHub Actions', icon: 'githubactions' },

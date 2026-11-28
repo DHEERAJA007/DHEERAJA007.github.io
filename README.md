@@ -29,7 +29,7 @@ All text, links, projects, experience and skills are in **`js/content.js`**. Sea
 | Education, skill groups | `content.education`, `content.skills.groups` |
 | Contact links, footer | `content.contact`, `content.footer` |
 
-**Photo:** `assets/portrait-cutout.webp` is your photo with the background removed (transparent WebP, 800×1000). To swap it, use another cut-out and point `hero.photo.src` at it. The bottom edge fades out automatically.
+**Photo:** `assets/portrait-vit.webp` is your photo with the background removed (transparent WebP, 800×1000). To swap it, use another cut-out with a **new filename** (so browsers don't show a cached old photo) and point `hero.photo.src` at it. The bottom edge fades out automatically.
 
 **Project images:** replace `assets/project-*.svg` with screenshots in a 16:10 ratio (e.g. 1600×1000 WebP). The grid shows 3 projects per row on laptops.
 
